@@ -1,6 +1,8 @@
 from rembg import remove
 from PIL import Image
 
+import utils.transport
+import utils.session
 # Input Image Load
 input_path = "C:\Users\Cg\Downloads\instructor.jpeg"  
 output_path = "passport_photo.png"
